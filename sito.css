@@ -1,0 +1,59 @@
+/* Stili comuni delle pagine di undermill.com. Valori dai token del kit (tokens.css); regole nel manuale del brand.
+   Le pagine seguono il tema del sistema: nello scuro i ruoli di tokens.css cambiano valore e il logo diventa il negativo (§2, §9). */
+@font-face {
+  font-family: "Jost";
+  src: url("caratteri/jost.woff") format("woff");
+  font-weight: 400 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Red Hat Mono";
+  src: url("caratteri/redhatmono.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+html { background: var(--um-background); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  color: var(--um-text); font: var(--um-body);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+.riquadro { padding-inline: var(--um-space-8); }
+header { padding-top: var(--um-space-7); }
+header img { display: block; width: 160px; height: auto; }
+main { flex: 1; padding-top: var(--um-space-8); }
+h1 { margin: 0; font: var(--um-display); letter-spacing: var(--um-display-tracking); }
+code { font-family: var(--um-font-mono); font-size: 0.9em; }
+
+/* Il link principale, con la zigrinatura fine (tokens.css). */
+.um-link:focus-visible, .link:focus-visible {
+  outline: var(--um-border-width) solid var(--um-text); outline-offset: var(--um-space-1);
+}
+/* Link nel testo corrente: sempre sottolineati, perché il colore da solo non basta (WCAG 1.4.1). */
+.link {
+  color: var(--um-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em;
+}
+.link:hover { text-decoration-thickness: 2px; }
+
+/* La fila larga, una per schermata, da un bordo all'altro, in fondo alla schermata sopra il piè di pagina.
+   Larga un numero intero di passi e chiusa da una tacca, centrata: lo scarto si divide tra i due lati (manuale §6). */
+.fila {
+  --t: var(--um-tick-wide);
+  margin: var(--um-space-8) auto 0; width: 100%; height: calc(var(--t) * 3);
+  color: var(--um-knurl);
+  background: repeating-linear-gradient(90deg, currentColor 0 var(--t), transparent var(--t) calc(var(--t) * 2));
+}
+@supports (width: round(down, 100%, 8px)) {
+  .fila { width: calc(round(down, 100% + var(--t), calc(var(--t) * 2)) - var(--t)); }
+}
+
+footer { padding-block: var(--um-space-6) var(--um-space-7); color: var(--um-text-secondary); }
+footer p { margin: 0; }
+
+@media (max-width: 760px) {
+  .riquadro { padding-inline: var(--um-space-5); }
+  header { padding-top: var(--um-space-5); }
+  main { padding-top: var(--um-space-7); }
+  h1 { font: var(--um-heading); letter-spacing: var(--um-heading-tracking); }
+  .fila { margin-top: var(--um-space-7); }
+}
