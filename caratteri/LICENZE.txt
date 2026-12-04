@@ -1,0 +1,16 @@
+Caratteri dell'identità Undermill. Entrambi sono distribuiti con la SIL Open Font License 1.1.
+Le righe qui sotto sono copiate dai dati contenuti nei file dei caratteri.
+
+Jost-VF.ttf
+  Famiglia: Jost
+  Copyright: Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
+  Licenza: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL
+  Testo della licenza: http://scripts.sil.org/OFL
+  Pagina: https://fonts.google.com/specimen/Jost
+
+RedHatMono-VF.ttf
+  Famiglia: Red Hat Mono
+  Copyright: Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)
+  Licenza: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org
+  Testo della licenza: https://openfontlicense.org
+  Pagina: https://fonts.google.com/specimen/Red+Hat+Mono
